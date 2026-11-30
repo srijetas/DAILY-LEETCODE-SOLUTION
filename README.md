@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1260-shift-2d-grid](https://github.com/srijetas/DAILY-LEETCODE-SOLUTION/tree/master/1260-shift-2d-grid) |
 | [1267-count-servers-that-communicate](https://github.com/srijetas/DAILY-LEETCODE-SOLUTION/tree/master/1267-count-servers-that-communicate) |
 | [1352-product-of-the-last-k-numbers](https://github.com/srijetas/DAILY-LEETCODE-SOLUTION/tree/master/1352-product-of-the-last-k-numbers) |
+| [1357-apply-discount-every-n-orders](https://github.com/srijetas/DAILY-LEETCODE-SOLUTION/tree/master/1357-apply-discount-every-n-orders) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/srijetas/DAILY-LEETCODE-SOLUTION/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1386-cinema-seat-allocation](https://github.com/srijetas/DAILY-LEETCODE-SOLUTION/tree/master/1386-cinema-seat-allocation) |
 | [1406-stone-game-iii](https://github.com/srijetas/DAILY-LEETCODE-SOLUTION/tree/master/1406-stone-game-iii) |
@@ -120,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0041-first-missing-positive](https://github.com/srijetas/DAILY-LEETCODE-SOLUTION/tree/master/0041-first-missing-positive) |
 | [0049-group-anagrams](https://github.com/srijetas/DAILY-LEETCODE-SOLUTION/tree/master/0049-group-anagrams) |
 | [1096-brace-expansion-ii](https://github.com/srijetas/DAILY-LEETCODE-SOLUTION/tree/master/1096-brace-expansion-ii) |
+| [1357-apply-discount-every-n-orders](https://github.com/srijetas/DAILY-LEETCODE-SOLUTION/tree/master/1357-apply-discount-every-n-orders) |
 | [1386-cinema-seat-allocation](https://github.com/srijetas/DAILY-LEETCODE-SOLUTION/tree/master/1386-cinema-seat-allocation) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/srijetas/DAILY-LEETCODE-SOLUTION/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/srijetas/DAILY-LEETCODE-SOLUTION/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
@@ -760,6 +762,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/srijetas/DAILY-LEETCODE-SOLUTION/tree/master/1352-product-of-the-last-k-numbers) |
+| [1357-apply-discount-every-n-orders](https://github.com/srijetas/DAILY-LEETCODE-SOLUTION/tree/master/1357-apply-discount-every-n-orders) |
 ## Data Stream
 |  |
 | ------- |
