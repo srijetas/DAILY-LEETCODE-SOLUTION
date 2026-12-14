@@ -1,11 +1,11 @@
 class Solution {
-    public String replaceDigits(String s) {
-        char[] arr = s.toCharArray();
+public String replaceDigits(String s) {
+char[] arr = s.toCharArray();
 
-        for (int index = 1; index < arr.length; index += 2) {
-            arr[index] = (char) (arr[index - 1] + (arr[index] - '0'));
-        }
-
-        return new String(arr);
+    for (int i = 1; i < arr.length; i += 2) {
+        arr[i] = (char)(arr[i - 1] + (arr[i] - '0'));
     }
+    return new String(arr);
+}
+
 }
